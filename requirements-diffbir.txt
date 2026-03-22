@@ -1,0 +1,10 @@
+# Extra dependencies for DiffBIR (after `git clone https://github.com/XPixelGroup/DiffBIR.git`).
+# Install into the same venv as film_restore; do NOT install DiffBIR's CUDA requirements.txt on Mac.
+#
+#   pip install -r requirements-diffbir.txt
+#
+pandas
+tensorboard
+protobuf
+huggingface_hub>=0.20.0
+# DiffBIR upstream also expects timm, einops, etc.; those are already in the main stack or pulled by open-clip.

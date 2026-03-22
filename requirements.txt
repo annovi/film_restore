@@ -1,0 +1,13 @@
+numpy
+opencv-python
+pillow
+tqdm
+pytest
+pyyaml
+torch
+torchvision
+einops
+realesrgan
+timm
+# DDColor is not on PyPI: clone https://github.com/piddnad/DDColor into ./DDColor (or pass --ddcolor_repo).
+# DiffBIR: clone https://github.com/XPixelGroup/DiffBIR into ./DiffBIR, then: pip install -r requirements-diffbir.txt

@@ -1,0 +1,34 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# Data & outputs (large images)
+data/
+tmp_out/
+
+# Model checkpoints (large .pth / .pt files)
+checkpoints/
+*.pth
+*.pt
+*.ckpt
+*.safetensors
+
+# Cloned external repos (users clone themselves)
+Restormer/
+DiffBIR/
+DDColor/
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+*.swp
+
+# Test / cache
+.pytest_cache/
+.mypy_cache/
+htmlcov/
+.coverage
